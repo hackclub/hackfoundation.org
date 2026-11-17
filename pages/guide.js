@@ -1,8 +1,13 @@
 import { Box, Container, Heading, Text } from 'theme-ui'
 import Head from 'next/head'
+import Image from 'next/image'
 import Meta from '@hackclub/meta'
 
-export default function Guide() {
+export function getStaticProps() {
+  return { props: { copyrightYear: new Date().getFullYear() } }
+}
+
+export default function Guide({ copyrightYear }) {
   return (
     <>
       <Meta
@@ -26,10 +31,12 @@ export default function Guide() {
           gap: 3
         }}
       >
-        <img
+        <Image
           src="https://assets.hackclub.com/flag-orpheus-top.svg"
           alt="Hack Club flag"
-          style={{ height: 40 }}
+          width={280}
+          height={158}
+          style={{ height: 40, width: 'auto' }}
         />
         <Box>
           <Text sx={{ fontWeight: 'bold', fontSize: [1, 2], color: '#1f2d3d' }}>
@@ -350,8 +357,7 @@ export default function Guide() {
         }}
       >
         <Text sx={{ fontSize: 1, color: '#6b7280' }}>
-          © {new Date().getFullYear()} The Hack Foundation · 501(c)(3) nonprofit
-          ·{' '}
+          © {copyrightYear} The Hack Foundation · 501(c)(3) nonprofit ·{' '}
           <a
             href="https://thehackfoundation.org"
             style={{ color: '#ec3750', textDecoration: 'none' }}
