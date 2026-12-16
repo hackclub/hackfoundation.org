@@ -146,6 +146,10 @@ see the source: https://github.com/hackclub/hackfoundation.org
 
   const publicFilings = [
     {
+      year: 2025,
+      link: 'https://cdn.hackclub.com/01a2809a-ee9e-7718-9bec-4b3f28aeabc9/990-2025.pdf'
+    },
+    {
       year: 2024,
       link: 'https://cdn.hackclub.com/019c4366-66a7-7b57-8103-5d7731c114d3/812908499_2024_202533219349309698_990.pdf'
     },
